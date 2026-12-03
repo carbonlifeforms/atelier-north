@@ -1,0 +1,11 @@
+title = "Atelier North"
+author = "SiteMill"
+source = "https://github.com/carbonlifeforms/atelier-north"
+release = "v1.0.0"
+order = 27
+tags = ["studio"]
+screenshots = ["screenshots/home.jpg"]
+
+description = """
+A branding studio's cases. Client, year, and what the job was.
+"""

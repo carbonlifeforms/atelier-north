@@ -1,0 +1,43 @@
+{
+  "collections": {
+    "pages": [
+      {
+        "id": "studio",
+        "values": {
+          "title": "The studio",
+          "slug": "studio",
+          "body": [
+            {
+              "id": "m0",
+              "type": "richtext",
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Atelier North is one room and a table. The work is the name, the paper, and the way a thing is printed."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "A job starts with the object, not with a deck of pages."
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

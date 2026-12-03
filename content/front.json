@@ -1,0 +1,11 @@
+{
+  "singletons": {
+    "home": {
+      "id": "singleton",
+      "values": {
+        "name": "Atelier North",
+        "line": "A studio for names, paper, and the things they are printed on."
+      }
+    }
+  }
+}

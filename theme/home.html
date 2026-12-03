@@ -1,0 +1,21 @@
+{{ $home := .Site.Plugins.front.home }}
+{{ $works := .Site.Plugins.works.works }}
+<section class="cases">
+  <header>
+    <h1>{{ $home.name }}</h1>
+    <p>{{ $home.line }}</p>
+  </header>
+  <ol>
+    {{ range $works }}
+    <li>
+      <a href="{{ .url }}">
+        <span class="n">{{ .position }}</span>
+        {{ with .image }}<img src="{{ .url }}" alt="{{ .alt }}">{{ end }}
+        <span class="who">{{ .band }} <em>{{ .year }}</em></span>
+        <span class="title">{{ .title }}</span>
+        <span class="sum">{{ .summary }}</span>
+      </a>
+    </li>
+    {{ end }}
+  </ol>
+</section>
