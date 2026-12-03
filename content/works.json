@@ -9,12 +9,12 @@
           "year": "2024",
           "band": "A bakery",
           "position": "01",
-          "summary": "The name, the bag, and the way the shop writes the loaves up.",
+          "summary": "The name, the paper bags, and how the loaves are written up.",
           "image": {
             "path": "media/4b/4be007ee912005c5d3cd730ba49327ad10be860c95ce1a0c377f6dad4de0a0cc.jpg",
             "alt": "Unprinted paper and a pencil."
           },
-          "body": "A bakery, 2024.\n\nThe name, the bag, and the way the shop writes the loaves up.",
+          "body": "A bakery, 2024.\n\nThe name, the paper bags, and how the loaves are written up.",
           "status": "published"
         }
       },
@@ -26,12 +26,12 @@
           "year": "2025",
           "band": "A ferry",
           "position": "02",
-          "summary": "The sheet you hold while you wait, and the green of the boat.",
+          "summary": "A timetable you can hold while you wait.",
           "image": {
             "path": "media/2a/2a9879673d85175fe5c9478b64dae7409182526266defc0af2633ebb3ead3ce9.jpg",
             "alt": "A green shopfront at dusk."
           },
-          "body": "A ferry, 2025.\n\nThe sheet you hold while you wait, and the green of the boat.",
+          "body": "A ferry, 2025.\n\nA timetable you can hold while you wait.",
           "status": "published"
         }
       },
@@ -43,12 +43,12 @@
           "year": "2026",
           "band": "A choir",
           "position": "03",
-          "summary": "One card for the year. The colour is the only decoration.",
+          "summary": "One card for the year's concerts.",
           "image": {
             "path": "media/c2/c2b9c0160ec8058f176ea2afea98051cb3ec86928b686199e0c770901c15c6f8.jpg",
             "alt": "Colour swatches on a studio wall."
           },
-          "body": "A choir, 2026.\n\nOne card for the year. The colour is the only decoration.",
+          "body": "A choir, 2026.\n\nOne card for the year's concerts.",
           "status": "published"
         }
       }

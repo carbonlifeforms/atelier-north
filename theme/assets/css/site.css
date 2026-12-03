@@ -25,10 +25,10 @@
 }
 
 :root {
-  --paper: #f5f4f1;
-  --ink: #111111;
-  --accent: #111111;
-  --line: rgba(17,17,17,0.18);
+  --paper: #111111;
+  --ink: #f5f4f1;
+  --accent: #e23d2b;
+  --line: rgba(245,244,241,0.28);
   --sans: "Familjen Grotesk", "Avenir Next", "Segoe UI", sans-serif;
   --serif: "Newsreader", "Iowan Old Style", Palatino, "Palatino Linotype", serif;
 }
@@ -38,7 +38,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: var(--sans);
   line-height: 1.45;
 }
 img { max-width: 100%; height: auto; }
@@ -98,15 +98,15 @@ main article h1, .piece h1 {
 }
 
 
-.cases { padding: 0.7rem 1.4rem 2rem; }
-.cases h1 { font-family: var(--sans); font-weight: 500; font-size: 3.2rem; margin: 0; letter-spacing: -0.03em; }
-.cases header p { margin: 0.2rem 0 0.7rem; font-style: italic; font-size: 1.25rem; }
-.cases ol { list-style: none; padding: 0; margin: 0; }
-.cases li { border-top: 1px solid var(--ink); }
-.cases a { display: grid; grid-template-columns: 4.4rem 2.2rem minmax(11rem, 0.8fr) 1.3fr; grid-template-rows: auto auto; column-gap: 0.75rem; row-gap: 0.15rem; text-decoration: none; padding: 0.55rem 0; align-items: center; }
-.cases img { grid-column: 1; grid-row: 1 / span 2; width: 4.4rem; height: 4.4rem; object-fit: cover; }
-.cases .n { grid-column: 2; grid-row: 1 / span 2; font-family: var(--sans); font-size: 0.75rem; }
-.cases .title { grid-column: 3; grid-row: 1 / span 2; font-size: 1.35rem; }
-.cases .who { grid-column: 4; grid-row: 1; font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.cases { padding: 0.6rem 1.2rem 2rem; }
+.cases h1 { font-family: var(--sans); font-weight: 500; font-size: 2.6rem; margin: 0; letter-spacing: -0.03em; }
+.cases header p { margin: 0.25rem 0 0.7rem; font-family: var(--sans); font-size: 1.15rem; }
+.cases ol { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.7rem; }
+.cases li { border: 0; }
+.cases a { display: block; text-decoration: none; }
+.cases img { width: 100%; height: 13rem; object-fit: cover; display: block; }
+.cases .n { display: none; }
+.cases .title { display: block; font-size: 1.3rem; margin-top: 0.4rem; }
+.cases .who { display: block; font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 0.15rem; }
 .cases .who em { font-style: normal; margin-left: 0.4rem; }
-.cases .sum { grid-column: 4; grid-row: 2; font-size: 0.98rem; }
+.cases .sum { display: block; font-size: 0.95rem; margin-top: 0.15rem; }
